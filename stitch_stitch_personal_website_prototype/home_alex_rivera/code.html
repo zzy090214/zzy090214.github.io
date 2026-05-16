@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c4c7c7",
+                    "secondary": "#5d5f5f",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-container-high": "#e9e8e7",
+                    "primary": "#000000",
+                    "tertiary-container": "#081d2b",
+                    "on-primary-container": "#858383",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "inverse-primary": "#c8c6c5",
+                    "surface": "#fbf9f9",
+                    "secondary-fixed": "#e2e2e2",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1b1c1c",
+                    "background": "#fbf9f9",
+                    "surface-bright": "#fbf9f9",
+                    "on-secondary-fixed-variant": "#454747",
+                    "tertiary-fixed-dim": "#b4c9db",
+                    "surface-variant": "#e4e2e2",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-tertiary-container": "#728697",
+                    "tertiary": "#000000",
+                    "surface-container": "#efeded",
+                    "on-tertiary-fixed-variant": "#354958",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#303031",
+                    "on-primary-fixed": "#1c1b1b",
+                    "tertiary-fixed": "#d0e5f8",
+                    "surface-tint": "#5f5e5e",
+                    "on-surface-variant": "#444748",
+                    "on-background": "#1b1c1c",
+                    "inverse-on-surface": "#f2f0f0",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface-dim": "#dbdad9",
+                    "on-secondary-container": "#616363",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-tertiary-fixed": "#081d2b",
+                    "error": "#ba1a1a",
+                    "primary-container": "#1c1b1b",
+                    "surface-container-low": "#f5f3f3",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "stack-xl": "128px",
+                    "gutter": "32px",
+                    "stack-md": "32px",
+                    "margin-mobile": "24px",
+                    "stack-lg": "64px",
+                    "margin-desktop": "80px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-xl": ["EB Garamond"],
+                    "headline-xl-mobile": ["EB Garamond"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg": ["EB Garamond"],
+                    "label-caps": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fbf9f9;
+            color: #1b1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-tertiary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md">
+<nav class="flex justify-between items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-primary cursor-pointer active:opacity-70 transition-all">
+                ALEX RIVERA
+            </div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex gap-gutter">
+<a class="text-primary dark:text-on-primary border-b border-tertiary pb-1 font-label-caps text-label-caps transition-all cursor-pointer" href="#">Home</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer" href="#">Portfolio</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer" href="#">About Me</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer" href="#">Contact</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-2 text-primary" onclick="toggleMenu()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+<!-- Mobile Dropdown -->
+<div class="hidden md:hidden bg-surface-container-lowest border-t border-outline-variant px-margin-mobile py-stack-md flex-col gap-unit" id="mobile-menu">
+<a class="py-2 text-primary font-label-caps text-label-caps" href="#">Home</a>
+<a class="py-2 text-secondary font-label-caps text-label-caps" href="#">Portfolio</a>
+<a class="py-2 text-secondary font-label-caps text-label-caps" href="#">About Me</a>
+<a class="py-2 text-secondary font-label-caps text-label-caps" href="#">Contact</a>
+</div>
+</header>
+<main class="pt-stack-xl">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-xl flex flex-col md:flex-row gap-gutter items-center min-h-[819px]">
+<div class="w-full md:w-1/2 flex flex-col gap-stack-md">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary max-w-lg reveal-on-scroll">
+                    Curating Silence through <span class="italic text-secondary">Design.</span>
+</h1>
+<p class="text-secondary font-body-lg text-body-lg max-w-md reveal-on-scroll">
+                    A multi-disciplinary approach to architectural consulting and visual identity, focusing on the spaces between elements.
+                </p>
+<div class="flex gap-stack-md pt-stack-md reveal-on-scroll">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-stack-lg py-4 hover:opacity-90 transition-opacity">
+                        VIEW WORK
+                    </button>
+<button class="border border-primary text-primary font-label-caps text-label-caps px-stack-lg py-4 hover:bg-surface-container transition-colors">
+                        SAY HELLO
+                    </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-[500px] bg-surface-container reveal-on-scroll relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-90 transition-transform duration-1000 hover:scale-105" data-alt="A minimalist architectural detail of a concrete facade with sharp shadows and clean geometric lines. The image captured in soft afternoon light emphasizes texture and structural purity. The overall atmosphere is quiet, modern, and high-end, aligning with a monochromatic and professional gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcARDEAWWrddezMcsIyRsTZyU5O8eg7bL96ClfQ4axcUge5YcrYicsgygJGgYlnPtwnDHZfRSgd_Iz8YQbY6DU2SA-5qKViTp-Dmjo7jb0iBGeyoPWP8EuGSpZNKx94RhWzjapWxawLeiHOxfpLMs9dFgNN0QqAagc93U0jzg7_2w2JENJpFQO6tV3aCPlh3UYxBfhrWA6sKWvSEtU4cukRauZfBbkifXgTffhXRuIbx167yijmM4-PFoM7qAQC8BQY-P8O-CqVgE"/>
+</div>
+</section>
+<!-- About Me Teaser -->
+<section class="bg-surface-container-low py-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 flex flex-col gap-unit reveal-on-scroll">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">01 / PHILOSOPHY</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Less, but <br/>intentional.</h2>
+</div>
+<div class="md:col-start-6 md:col-span-7 flex flex-col gap-stack-md reveal-on-scroll">
+<p class="text-body-lg font-body-lg text-on-surface">
+                        Based in Mexico City, I work with global brands to reduce visual noise. My practice is built on the belief that meaningful design doesn't shout; it provides a quiet clarity that allows the core message to breathe.
+                    </p>
+<a class="group inline-flex items-center gap-2 font-label-caps text-label-caps text-primary cursor-pointer border-b border-transparent hover:border-primary w-fit pb-1 transition-all" href="#">
+                        LEARN MORE ABOUT MY PROCESS
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Portfolio Highlights -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-xl">
+<div class="flex justify-between items-end mb-stack-lg reveal-on-scroll">
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">02 / PORTFOLIO</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Recent Artifacts</h2>
+</div>
+<a class="hidden md:block font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">SEE ALL PROJECTS</a>
+</div>
+<!-- Bento Grid Portfolio -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Project 1 -->
+<div class="md:col-span-8 group relative overflow-hidden h-[600px] bg-surface-container reveal-on-scroll">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0" data-alt="A wide shot of a minimalist luxury interior with floor-to-ceiling windows overlooking a serene landscape. The room features a single designer chair and neutral tones, creating a sense of exclusive tranquility. High-key lighting creates soft reflections on polished surfaces, emphasizing high-end residential architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfDUoox_V5z-8Ou9menbgHxkM5z3irQIUiYSTl-Gu7M4oPiq1xTPCAXY1n8U1G2DtSxKpu96VUE12mQgOq3ZWBPjRPJinvKCKAPghzVElT-uxAbkoOUNAE7LCTxzgrym_og3hZ4oDvoK0azInS_V9bMxMF31ObvapcqtA-1HrGO7Rt_M0tN7siO0eY2dAXBfrys-__QI2mVdtXbJW-hRIUnWEJCwJBsmrFu0yW-ldGlZyaf8HADEQQUlEGNbquCDeDQQ0vWa2GmLs"/>
+<div class="absolute bottom-0 left-0 p-stack-md bg-gradient-to-t from-black/50 to-transparent w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-caps text-label-caps text-white/80">RETAIL • 2023</span>
+<h3 class="font-headline-md text-headline-md text-white">The Monochrome Boutique</h3>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="md:col-span-4 group relative overflow-hidden h-[600px] bg-surface-container reveal-on-scroll">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0" data-alt="A minimalist corporate workspace with clean white desks and ergonomic furniture. The lighting is diffused and even, showcasing a high-end professional environment. Large architectural windows let in natural daylight, creating a bright and focused workspace aesthetic with no visual clutter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9XRE6jxRB7gtKJw8oIAX8wQrLI9ociziAVNPx2xeUpjGPma7zwvyK1wPEjR04WoHGnEvaUlb8QWv2h5Vi2_4eWGXOunb9dhY29Gk62Hv615TnDqEDfhtmtXWwA3idNf4fRn7dUmuFjgeqQ0AlNuU417P-vos_zbDWZ7nuQtidp8Y0V7dJHBec6NsHK_0f95kS77Ww0VNGGjZg7XBEZR1DegZA7ZEcYBjYNdw9p-BHvKFELu62xha2_LOEULNKnsFXiSymxZkOn0o"/>
+<div class="absolute bottom-0 left-0 p-stack-md bg-gradient-to-t from-black/50 to-transparent w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-caps text-label-caps text-white/80">WORKSPACE • 2024</span>
+<h3 class="font-headline-md text-headline-md text-white">Luma Office</h3>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="md:col-span-5 group relative overflow-hidden h-[450px] bg-surface-container reveal-on-scroll">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0" data-alt="Abstract architectural lines of a modern museum stairway. The contrast between bright white surfaces and deep shadows creates a dramatic graphic composition. The minimalist design showcases structural elegance and a gallery-like atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBflGLqjaCRULPx8zZGIzrH4gF4J4ifDlaHpw2lwmtf_qXtck_wNpvyOrXI8R_8qxsmaxOALacRva5mwwQm-VF7mDWTYD1FapTewsFQ3Ejwuj32D2aPQyYWkJUYL-4HBYq8MQY7kvOcF1_9Sod0MoDj_X-lxLnxMCRM7njCyuLvUwEBJnbLtBvfaewIOFR8gZSx40ojTM6ccazq5tAEZbsJ8RfrPt0pR66bV50h0_mUmq7qtUbqknpPbwkiI4Ca4Tpd9kNcuBotm40"/>
+<div class="absolute bottom-0 left-0 p-stack-md bg-gradient-to-t from-black/50 to-transparent w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-caps text-label-caps text-white/80">PUBLIC • 2022</span>
+<h3 class="font-headline-md text-headline-md text-white">Axis Museum</h3>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-7 group relative overflow-hidden h-[450px] bg-surface-container reveal-on-scroll">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-110 group-hover:grayscale-0" data-alt="A clean, minimalist kitchen design with dark matte finishes and hidden appliances. A single beam of natural light illuminates a stone countertop, highlighting the premium materiality and quiet luxury of the space. The design is intentional, functional, and deeply serene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8IYhxC97uYBRhdpu5u4nfpyE8OJiXo9hL6k4SjXTWu631zh7x5N17YgubLNu_AqgzHfjY4xCyoSvdvaXyBaV3xDERMsA1Zn4G6dT1kh_G1ARzJvvVxYTHmR82m9vR6qjDNB_n3YuQ6O6uIcycVcV4AiMQDsBgoNOpL7Oby9kO1FRX7GVnjV2PY4QWgyHgCJfS3a0sgyOHWrbGV5-XEH9rYQnzxzc6nvm4wJ3d3yW9tYtywVgxR_oRyG_ROZXpeytQjkKXJHsYRO8"/>
+<div class="absolute bottom-0 left-0 p-stack-md bg-gradient-to-t from-black/50 to-transparent w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-caps text-label-caps text-white/80">RESIDENTIAL • 2023</span>
+<h3 class="font-headline-md text-headline-md text-white">Villa Silence</h3>
+</div>
+</div>
+</div>
+<div class="md:hidden mt-stack-md text-center">
+<a class="font-label-caps text-label-caps text-primary underline underline-offset-4" href="#">SEE ALL PROJECTS</a>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-xl border-t border-outline-variant">
+<div class="flex flex-col items-center text-center gap-stack-md reveal-on-scroll">
+<h2 class="font-headline-lg text-headline-lg text-primary max-w-2xl">Ready to reduce the noise?</h2>
+<p class="text-secondary font-body-lg text-body-lg max-w-lg">
+                    I am currently accepting select projects for 2024. If your brand values clarity and sophistication, let's connect.
+                </p>
+<div class="mt-stack-md">
+<a class="font-headline-md text-headline-md text-primary hover:text-tertiary transition-colors border-b-2 border-primary pb-2" href="mailto:hello@alexrivera.com">
+                        hello@alexrivera.com
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-background border-t border-outline-variant dark:border-on-tertiary-container">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-container-max mx-auto px-margin-desktop py-stack-lg gap-gutter">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-primary">
+                ALEX RIVERA
+            </div>
+<div class="flex flex-wrap justify-center gap-gutter text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps">
+<a class="hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">INSTAGRAM</a>
+<a class="hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">LINKEDIN</a>
+<a class="hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">DRIBBBLE</a>
+<a class="hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">EMAIL</a>
+</div>
+<div class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps opacity-50">
+                © 2024 ALEX RIVERA. CURATED SILENCE.
+            </div>
+</div>
+</footer>
+<script>
+        // Reveal elements on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>

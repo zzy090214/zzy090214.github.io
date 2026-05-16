@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-body-md text-body-md text-on-background antialiased;
+    @apply bg-background text-on-background;
+  }
+}
+
+@layer utilities {
+  .material-icon {
+    display: inline-block;
+    vertical-align: middle;
+  }
+}

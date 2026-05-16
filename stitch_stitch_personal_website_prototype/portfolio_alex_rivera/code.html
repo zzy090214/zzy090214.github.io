@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio — Alex Rivera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+        
+        .project-card img {
+            transition: transform 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+        
+        .project-card:hover img {
+            transform: scale(1.03);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline-variant": "#c4c7c7",
+                      "secondary": "#5d5f5f",
+                      "primary-fixed": "#e5e2e1",
+                      "surface-container-high": "#e9e8e7",
+                      "primary": "#000000",
+                      "tertiary-container": "#081d2b",
+                      "on-primary-container": "#858383",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "inverse-primary": "#c8c6c5",
+                      "surface": "#fbf9f9",
+                      "secondary-fixed": "#e2e2e2",
+                      "on-tertiary": "#ffffff",
+                      "on-surface": "#1b1c1c",
+                      "background": "#fbf9f9",
+                      "surface-bright": "#fbf9f9",
+                      "on-secondary-fixed-variant": "#454747",
+                      "tertiary-fixed-dim": "#b4c9db",
+                      "surface-variant": "#e4e2e2",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-tertiary-container": "#728697",
+                      "tertiary": "#000000",
+                      "surface-container": "#efeded",
+                      "on-tertiary-fixed-variant": "#354958",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#303031",
+                      "on-primary-fixed": "#1c1b1b",
+                      "tertiary-fixed": "#d0e5f8",
+                      "surface-tint": "#5f5e5e",
+                      "on-surface-variant": "#444748",
+                      "on-background": "#1b1c1c",
+                      "inverse-on-surface": "#f2f0f0",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "surface-dim": "#dbdad9",
+                      "on-secondary-container": "#616363",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "outline": "#747878",
+                      "surface-container-highest": "#e4e2e2",
+                      "on-tertiary-fixed": "#081d2b",
+                      "error": "#ba1a1a",
+                      "primary-container": "#1c1b1b",
+                      "surface-container-low": "#f5f3f3",
+                      "secondary-container": "#dfe0e0",
+                      "surface-container-lowest": "#ffffff",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "stack-xl": "128px",
+                      "gutter": "32px",
+                      "stack-md": "32px",
+                      "margin-mobile": "24px",
+                      "stack-lg": "64px",
+                      "margin-desktop": "80px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "body-md": ["hankenGrotesk"],
+                      "label-sm": ["hankenGrotesk"],
+                      "headline-md": ["ebGaramond"],
+                      "headline-xl": ["ebGaramond"],
+                      "headline-xl-mobile": ["ebGaramond"],
+                      "body-lg": ["hankenGrotesk"],
+                      "headline-lg": ["ebGaramond"],
+                      "label-caps": ["hankenGrotesk"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                      "label-sm": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "headline-xl-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "body-lg": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface dark:bg-background">
+<nav class="flex justify-between items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-primary cursor-pointer active:opacity-70 transition-all">
+                ALEX RIVERA
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Home</a>
+<a class="text-primary dark:text-on-primary border-b border-tertiary pb-1 font-label-caps text-label-caps cursor-pointer" href="#">Portfolio</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">About Me</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="md:hidden flex items-center justify-center p-2">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-stack-xl">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-stack-lg mb-stack-xl">
+<div class="max-w-3xl">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl mb-stack-md text-primary">
+                    Selected work from a decade of <span class="italic">intentional</span> design.
+                </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl">
+                    A curated selection of projects focusing on visual identity, digital experiences, and the intersection of form and function.
+                </p>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-lg overflow-x-auto">
+<div class="flex items-center gap-gutter whitespace-nowrap border-b border-outline-variant/30 pb-4">
+<button class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-4 transition-all">All Projects</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary pb-4 transition-all">Branding</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary pb-4 transition-all">Digital</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary pb-4 transition-all">Typography</button>
+</div>
+</section>
+<!-- Portfolio Grid (Asymmetric Bento) -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pb-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Project 1: Large Featured -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden aspect-[16/10] bg-surface-container-low project-card">
+<img alt="Branding Project" class="w-full h-full object-cover" data-alt="A sophisticated minimalist branding project featuring clean lines and a monochrome color palette. The scene is captured in a high-end studio with soft side lighting that highlights the texture of premium paper stocks. The overall aesthetic is gallery-modern, utilizing deep blacks and crisp whites to create a sense of curated silence and luxury. The composition is architectural and calm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Rfw97l0PRW4Ebveo5O1xfQIraL4yBkzt5jHqmQf46ASccwLmwbIFu9utbglg58HC6iMRbvznjhu-hQuVJRbpul_uMF016-HESd7ixuWrOgojZul4mbEUDz0QuJZksj4soUYiTEwxLQk_vZcfi7WqSXyHgpEIGc1J5nK4_q1W4bk-Z79bxz1QEp7C4cwoUoRki4Kno3Di4ZQRYLWiWlHzUN65sccGLZ_N8OXmUPBYZM8NOsbJELVwNEsQLAhsCXT6A_UUshieJIU"/>
+<div class="absolute inset-0 bg-primary/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+</div>
+<div class="mt-6 flex justify-between items-baseline">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Branding / Identity</span>
+<h3 class="font-headline-md text-headline-md text-primary">Lumina Architectural Studio</h3>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity translate-x-[-10px] group-hover:translate-x-0">arrow_forward</span>
+</div>
+</div>
+<!-- Project 2: Side Vertical -->
+<div class="md:col-span-4 group cursor-pointer md:mt-24">
+<div class="relative overflow-hidden aspect-[3/4] bg-surface-container-low project-card">
+<img alt="Digital Experience" class="w-full h-full object-cover" data-alt="An abstract digital interface design displayed on a sleek, thin-bezel screen in a bright, minimalist workspace. The visual style is ethereal and clean, with soft gradients and precise typography. High-key lighting creates a professional, tech-forward atmosphere that aligns with a high-end design consultant's aesthetic. The color palette is strictly neutral with subtle tonal layers of gray and off-white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwPmpWQ2E83iu1wo0TQD2ugtUhjuLDgt6nBUIkkF-z3FlBJBysH8ZQapJUsoRB150m9IHOioMCHPQTQOzdYCA_rFMeef1AoirdrWhHP3addNqZ9Devrud_6d3jQRpzCRhSA8Y_Kd-2x1mPc33hI_WqDkGImpXmGbWJLhxduOTBHqY3T-IQ31zLAQMyp6cB_y2l7dJuTTRS7HXO2rnBgYSp4tu7CpWZpXUvrsLI-rOz7uS-QQbLfW4hAjRwZZ1SW1UYCcbHukM8asE"/>
+</div>
+<div class="mt-6">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Digital / UX</span>
+<h3 class="font-headline-md text-headline-md text-primary">Ethereal Interface System</h3>
+</div>
+</div>
+<!-- Project 3: Medium -->
+<div class="md:col-span-5 group cursor-pointer">
+<div class="relative overflow-hidden aspect-square bg-surface-container-low project-card">
+<img alt="Typography Study" class="w-full h-full object-cover" data-alt="A close-up shot of elegant editorial typography printed on heavy, textured cream-colored paper. The lighting is soft and diffused, casting gentle shadows that emphasize the letterforms' precision. The style is strictly minimalist and sophisticated, reflecting a high-end creative director's eye for detail. The mood is serene and academic, focusing on the beauty of pure black ink on a warm white surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsB2E5N3HZvrOg9146QpTTXFLd1AFmqK6sbAlNnhieJeT4OKua0c5VKvJRfshImnF36X6HWY19pHgLY-mGQu-kUl9blUVoCmSHR8bgBvBvEKcwBsTUtiqKKGQTWMNmj2-EgVgQCgMlC_6OVkBFIgZFWnB1jpcN2t75CoXGhIWianAlZioWoa8naGDxbu9wpKjXN1m6QayzDw1BKjODgic9ibhxVxtUPoFGV_m9brC3-NvKL9ciPu6AeXquBEgpQP6GGSwmBTUYGbs"/>
+</div>
+<div class="mt-6">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Typography / Print</span>
+<h3 class="font-headline-md text-headline-md text-primary">The Serif Collection</h3>
+</div>
+</div>
+<!-- Project 4: Horizontal -->
+<div class="md:col-span-7 group cursor-pointer md:-mt-12">
+<div class="relative overflow-hidden aspect-[16/9] bg-surface-container-low project-card">
+<img alt="Interior Design" class="w-full h-full object-cover" data-alt="A wide-angle shot of a minimalist, modern living space with clean architectural lines and high-end furniture. The room is flooded with natural light from large floor-to-ceiling windows, creating a bright and airy atmosphere. The color palette consists of whites, grays, and natural wood tones, embodying a gallery-modern aesthetic. Every element is perfectly placed to create a sense of balance, exclusivity, and silence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLXH_Ie5leXNxvmvIoYEoLPwYlRPO2Zpn5bd_bEO9FtW816gHX1E2iumqR6yZoraSB2_CxM3OJa-HS496gqdHj9jl0RaZCFxugK-UdKmeA2g4UN4X6VZsahmhs882iA6DKcdAt3-a-5XauQiQSG1KVHY-_kdEp2E2v5wPJLnC93Bu7-4mT6-j9JmnXmwPY0qS9qXhgyZxBVLHiuac4MC50xlZan6aniqocaOwTU2cmH2Q5dgtyVk1sQmoXpkSkr4jmqkgsyfE99pw"/>
+</div>
+<div class="mt-6">
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Branding / Spatial</span>
+<h3 class="font-headline-md text-headline-md text-primary">Habitat Concept Store</h3>
+</div>
+</div>
+<!-- Project 5: Wide -->
+<div class="md:col-span-12 group cursor-pointer mt-12">
+<div class="relative overflow-hidden aspect-[21/9] bg-surface-container-low project-card">
+<img alt="Editorial Design" class="w-full h-full object-cover" data-alt="A series of minimalist editorial magazines spread across a vast white marble surface. The lighting is crisp and overhead, revealing the clean layout and sophisticated use of whitespace in the print design. The aesthetic is ultra-modern and expensive-feeling, using a restrained palette of deep charcoal and off-white. The composition feels intentional and professionally curated for an executive audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnBDBVR_eZeDO7OvzIqGx0C6Eq-ZNZOAPRg-tk1V_3nFao8Flk-ZDStdHzI_-I0oAHdudWiaMQH7ifogohIfJm9k7oemtp3w410mLO23PQPnd09MYpT1Az5hNLfsejIpwOgGs2ctkLFDdzePZCknUKQjVl75OisuoJ-NZ2wHvJu0Sie5-oSKEPHKMqSB1xj_m5bZewpV4g3Xf-7O3N63y5ND_7RQL6ACONMXrPi7VlNWNQzHseHyawwlErrLevK3vc4dK3qGGkJEU"/>
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">Editorial / Art Direction</span>
+<h3 class="font-headline-md text-headline-md text-primary">Silence Quarterly</h3>
+</div>
+<div class="pb-1">
+<button class="font-label-caps text-label-caps text-primary border border-primary px-6 py-2 hover:bg-primary hover:text-on-primary transition-all duration-300">View Project</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-surface-container-lowest py-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Have a vision?</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-stack-lg max-w-xl mx-auto">
+                    I am currently accepting select commissions for late 2024. Let's discuss how we can bring clarity to your brand.
+                </p>
+<a class="inline-block bg-primary text-on-primary font-label-caps text-label-caps px-12 py-5 hover:opacity-90 transition-opacity" href="mailto:hello@alexrivera.com">
+                    START A PROJECT
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-outline-variant/30 bg-surface dark:bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg gap-gutter">
+<div class="font-label-caps text-label-caps text-secondary dark:text-on-secondary-fixed-variant tracking-widest">
+                © 2024 ALEX RIVERA. CURATED SILENCE.
+            </div>
+<div class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-secondary hover:text-tertiary transition-colors duration-200" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-tertiary transition-colors duration-200" href="#">LINKEDIN</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-tertiary transition-colors duration-200" href="#">DRIBBBLE</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-tertiary transition-colors duration-200" href="#">EMAIL</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Micro-interaction for filter buttons
+        const filterButtons = document.querySelectorAll('button.font-label-caps');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-4');
+                    b.classList.add('text-secondary', 'pb-4');
+                });
+                btn.classList.remove('text-secondary');
+                btn.classList.add('text-primary', 'border-b-2', 'border-primary');
+            });
+        });
+
+        // Sticky Nav Shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.style.boxShadow = '0 20px 40px rgba(0,0,0,0.03)';
+            } else {
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body></html>

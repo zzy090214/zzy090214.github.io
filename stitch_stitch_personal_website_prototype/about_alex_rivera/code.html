@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About — ALEX RIVERA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c4c7c7",
+                        "secondary": "#5d5f5f",
+                        "primary-fixed": "#e5e2e1",
+                        "surface-container-high": "#e9e8e7",
+                        "primary": "#000000",
+                        "tertiary-container": "#081d2b",
+                        "on-primary-container": "#858383",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "inverse-primary": "#c8c6c5",
+                        "surface": "#fbf9f9",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1b1c1c",
+                        "background": "#fbf9f9",
+                        "surface-bright": "#fbf9f9",
+                        "on-secondary-fixed-variant": "#454747",
+                        "tertiary-fixed-dim": "#b4c9db",
+                        "surface-variant": "#e4e2e2",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-tertiary-container": "#728697",
+                        "tertiary": "#000000",
+                        "surface-container": "#efeded",
+                        "on-tertiary-fixed-variant": "#354958",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#303031",
+                        "on-primary-fixed": "#1c1b1b",
+                        "tertiary-fixed": "#d0e5f8",
+                        "surface-tint": "#5f5e5e",
+                        "on-surface-variant": "#444748",
+                        "on-background": "#1b1c1c",
+                        "inverse-on-surface": "#f2f0f0",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "surface-dim": "#dbdad9",
+                        "on-secondary-container": "#616363",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "outline": "#747878",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-tertiary-fixed": "#081d2b",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1c1b1b",
+                        "surface-container-low": "#f5f3f3",
+                        "secondary-container": "#dfe0e0",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "stack-xl": "128px",
+                        "gutter": "32px",
+                        "stack-md": "32px",
+                        "margin-mobile": "24px",
+                        "stack-lg": "64px",
+                        "margin-desktop": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "headline-md": ["EB Garamond"],
+                        "headline-xl": ["EB Garamond"],
+                        "headline-xl-mobile": ["EB Garamond"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["EB Garamond"],
+                        "label-caps": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-xl-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fbf9f9;
+            color: #1b1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-on-scroll.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface dark:bg-background">
+<nav class="flex justify-between items-center w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-md">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-on-primary">
+                ALEX RIVERA
+            </div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<button aria-label="Menu" class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-stack-md">
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Home</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Portfolio</a>
+<a class="text-primary dark:text-on-primary border-b border-tertiary pb-1 font-label-caps text-label-caps cursor-pointer active:opacity-70" href="#">About Me</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-primary dark:hover:text-on-primary transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Contact</a>
+</div>
+</nav>
+</header>
+<main class="pt-[140px]">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 reveal-on-scroll">
+<span class="font-label-caps text-label-caps text-secondary mb-unit block">INTRODUCTION</span>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary leading-none mb-stack-md">
+                        Architecting digital narratives through <span class="italic">intentional</span> design.
+                    </h1>
+</div>
+<div class="md:col-span-4 flex items-end reveal-on-scroll" style="transition-delay: 200ms;">
+<p class="font-body-lg text-body-lg text-secondary">
+                        Based in New York, Alex Rivera is a multi-disciplinary designer specializing in the intersection of visual identity and digital strategy.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Profile Image -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-xl reveal-on-scroll">
+<div class="aspect-[16/7] w-full overflow-hidden grayscale contrast-110">
+<img alt="Alex Rivera Portrait" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-1000" data-alt="A sophisticated black and white portrait of a male designer in a minimalist studio environment. The lighting is soft and directional, casting subtle shadows that emphasize facial features and texture. He is wearing a dark, high-quality charcoal turtleneck. The background is a clean, bright gallery wall, embodying a professional and modern aesthetic with high-key contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQe4llErSbh9ClHz6pka0E6w7cJUFBLWGl1LXKrBtYU8T8HsiA4mNkLKm3OkHDUX2xv7gJe0-5KbQ2IP6I0eC-E_t1143OQBPJO0_sOz014OhmMzin6aq55MqcqeekCk0d4fhiC2GQXrOiWnJ4A86bHVc0J1D131U3a1QGwyjt1oHsci6N4gyeLGWCujx37xzt77cr0SrDCOcGgpvpx_axVe3Jd7d3y7kAcZVZtclU10J2prSxqf3mp84H_4zta6SDOxK734xW_B4"/>
+</div>
+</section>
+<!-- Philosophy Section -->
+<section class="bg-surface-container-low py-stack-xl mb-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-start-2 md:col-span-10 reveal-on-scroll text-center">
+<span class="font-label-caps text-label-caps text-secondary mb-stack-md block">PHILOSOPHY</span>
+<blockquote class="font-headline-lg text-headline-lg text-primary leading-tight">
+                            "True sophistication lies in what we choose to omit. I believe design should serve as a silent, powerful conduit for purpose, never competing with the essence it carries."
+                        </blockquote>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience & Journey -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 reveal-on-scroll">
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-md">Professional Journey</h2>
+<p class="text-secondary pr-margin-mobile">A decade of refining visual languages for brands that value silence as much as sound.</p>
+</div>
+<div class="md:col-span-8">
+<div class="space-y-stack-md reveal-on-scroll" style="transition-delay: 200ms;">
+<!-- Exp Item -->
+<div class="border-b border-outline-variant pb-stack-md flex flex-col md:flex-row justify-between group">
+<div class="mb-4 md:mb-0">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">2021 — PRESENT</span>
+<h3 class="font-body-lg text-body-lg text-primary font-semibold">Senior Art Director</h3>
+<p class="text-secondary">Lumiere Global Studio</p>
+</div>
+<div class="md:w-1/2">
+<p class="text-body-md text-secondary">Leading a team of designers to redefine digital presence for Fortune 500 clients, focusing on architectural minimalism and high-end consumer journeys.</p>
+</div>
+</div>
+<!-- Exp Item -->
+<div class="border-b border-outline-variant pb-stack-md flex flex-col md:flex-row justify-between group">
+<div class="mb-4 md:mb-0">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">2018 — 2021</span>
+<h3 class="font-body-lg text-body-lg text-primary font-semibold">Visual Identity Designer</h3>
+<p class="text-secondary">Ethereal Branding Co.</p>
+</div>
+<div class="md:w-1/2">
+<p class="text-body-md text-secondary">Crafting comprehensive identity systems. Developed brand guidelines for over 30 independent boutiques and luxury labels across Europe.</p>
+</div>
+</div>
+<!-- Exp Item -->
+<div class="border-b border-outline-variant pb-stack-md flex flex-col md:flex-row justify-between group">
+<div class="mb-4 md:mb-0">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">2015 — 2018</span>
+<h3 class="font-body-lg text-body-lg text-primary font-semibold">Freelance Consultant</h3>
+<p class="text-secondary">Independent</p>
+</div>
+<div class="md:w-1/2">
+<p class="text-body-md text-secondary">Working at the intersection of UI/UX and Art Direction, collaborating with startups to establish their initial visual footprint in the tech landscape.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Bento Grid -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-unit reveal-on-scroll">
+<!-- Skill 1 -->
+<div class="bg-surface-container p-stack-md border border-outline-variant/30 flex flex-col justify-between aspect-square md:aspect-auto md:h-[400px]">
+<span class="material-symbols-outlined text-4xl text-primary">strategy</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-2">DESIGN STRATEGY</h4>
+<p class="text-body-md text-secondary">Translating business objectives into aesthetic frameworks that resonate with premium audiences.</p>
+</div>
+</div>
+<!-- Skill 2 -->
+<div class="bg-primary text-on-primary p-stack-md flex flex-col justify-between aspect-square md:aspect-auto md:h-[400px]">
+<span class="material-symbols-outlined text-4xl text-on-primary">draw</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-primary mb-2">ART DIRECTION</h4>
+<p class="text-body-md text-on-primary-container">Creating a cohesive visual voice across photography, typography, and motion to ensure brand narrative integrity.</p>
+</div>
+</div>
+<!-- Skill 3 -->
+<div class="bg-surface-container p-stack-md border border-outline-variant/30 flex flex-col justify-between aspect-square md:aspect-auto md:h-[400px]">
+<span class="material-symbols-outlined text-4xl text-primary">grid_view</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-2">VISUAL IDENTITY</h4>
+<p class="text-body-md text-secondary">Developing timeless, minimalist icons and typographic systems that age with grace and clarity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Download Resume Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-xl py-stack-lg border-t border-b border-outline-variant reveal-on-scroll">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary text-center md:text-left">Interested in the finer details?</h2>
+<a class="inline-flex items-center gap-4 px-stack-lg py-4 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-all duration-300 active:opacity-70 group" href="#">
+                    DOWNLOAD FULL RESUME
+                    <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform">download</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-background border-t border-outline-variant dark:border-on-tertiary-container">
+<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-container-max mx-auto px-margin-desktop py-stack-lg gap-gutter">
+<div class="font-headline-md text-headline-md text-primary dark:text-on-primary">
+                ALEX RIVERA
+            </div>
+<div class="flex gap-stack-md">
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">INSTAGRAM</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">LINKEDIN</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">DRIBBBLE</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps hover:text-tertiary dark:hover:text-tertiary-fixed-dim transition-colors duration-200 inline-block" href="#">EMAIL</a>
+</div>
+<div class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps">
+                © 2024 ALEX RIVERA. CURATED SILENCE.
+            </div>
+</div>
+</footer>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Smooth header shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.style.boxShadow = '0 20px 40px rgba(0,0,0,0.03)';
+            } else {
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body></html>
